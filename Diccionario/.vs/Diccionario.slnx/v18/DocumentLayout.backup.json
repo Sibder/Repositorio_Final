@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Visual studio\\Diccionario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC38BE1-C75D-4705-A837-C01F2AB94CAB}|Diccionario\\Diccionario.pyproj|C:\\Users\\User\\Desktop\\Visual studio\\Diccionario\\Diccionario\\Diccionario.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BAC38BE1-C75D-4705-A837-C01F2AB94CAB}|Diccionario\\Diccionario.pyproj|solutionrelative:Diccionario\\Diccionario.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Diccionario.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Visual studio\\Diccionario\\Diccionario\\Diccionario.py",
+              "RelativeDocumentMoniker": "Diccionario\\Diccionario.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Visual studio\\Diccionario\\Diccionario\\Diccionario.py",
+              "RelativeToolTip": "Diccionario\\Diccionario.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-19T18:24:48.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
